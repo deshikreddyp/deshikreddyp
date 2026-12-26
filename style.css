@@ -1,17 +1,17 @@
 :root {
-  color-scheme: light;
-  --bg: #ffffff;
-  --bg-gradient: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
-  --header-bg: rgba(255, 255, 255, 0.8);
-  --panel: #f9fafb;
-  --panel-2: #f3f4f6;
-  --text: #111827;
-  --text-inverse: #ffffff;
-  --brand-color: #111827;
-  --muted: #6b7280;
-  --accent: #2563eb;
-  --accent-2: #059669;
-  --border: #e5e7eb;
+  color-scheme: dark;
+  --bg: #0b1220;
+  --bg-gradient: linear-gradient(180deg, #0b1220 0%, #0a0f1c 100%);
+  --header-bg: rgba(11, 18, 32, 0.82);
+  --panel: #111827;
+  --panel-2: #0f172a;
+  --text: #e5e7eb;
+  --text-inverse: #0b1220;
+  --brand-color: #ffffff;
+  --muted: #94a3b8;
+  --accent: #60a5fa;
+  --accent-2: #22c55e;
+  --border: #1f2937;
   --maxw: 980px;
 }
 
@@ -66,7 +66,7 @@ main > .container > :first-child { margin-top: 0; }
   background: linear-gradient(180deg, var(--panel) 0%, var(--panel-2) 100%);
   border: 1px solid var(--border);
   border-radius: 18px; padding: 1.5rem;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
 }
 .card > :first-child { margin-top: 0; }
 .card > :last-child { margin-bottom: 0; }
